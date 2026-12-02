@@ -36,7 +36,7 @@ profile:
   # Your CV as a PDF, inside the "static" folder. Upload it to
   # static/files/ and put its name here, e.g.  cv: /files/My_CV.pdf
   # Leave it empty ("") to hide the "Download CV" button.
-  cv: ""
+  cv: "files/CV.pdf"
   cvLabel: Download CV
 
   # Round icons under your name. Remove the ones you don't need.
@@ -44,13 +44,13 @@ profile:
   links:
     - icon: email
       label: Email
-      url: mailto:alex@example.com
+      url: mailto:kristocopani@gmail.com
     - icon: linkedin
       label: LinkedIn
-      url: https://www.linkedin.com/in/your-profile/
+      url: https://www.linkedin.com/in/christos-copani-498b83163/
     - icon: github
       label: GitHub
-      url: https://github.com/your-username
+      url: https://github.com/quantumryuu
 
 about:
   title: About me
@@ -86,27 +86,86 @@ sections:
           - Partnered with the Systems & Cloud teams to align security best practices with infrastructure design, Azure configurations, and M365 integrations.
           - Supported executive leadership with risk assessments, security reports, and strategic recommendations to continually improve the organization’s security posture.
 
-      - title: Systems Administrator
-        org: Sample Ltd
-        dates: June 2020 - December 2023
+      - title: Deputy Head of Systems & Cloud
+        org: AlgoSystems S.A.
+        dates: November 2024 - June 2025
         bullets:
-          - Managed Windows and Linux servers, backups and user accounts.
-          - Automated routine tasks, saving the team several hours per week.
+          - Oversaw the design, deployment, and maintenance of both on-premises and cloud infrastructure, leading a team of systems and cloud engineers to ensure operational excellence.
+          - Led migration and integration projects aligning with business continuity and modernization goals.
+          - Collaborated with leadership to define cloud roadmaps, enforce governance policies, and evaluate new technologies to enhance infrastructure efficiency.
+          - Mentored and guided team members, establishing best practices, documentation standards, and streamlined support processes.
+          - Acted as a key liaison between technical teams, vendors, and management, providing clear communication and ensuring successful project delivery.
+
+      - title: Senior Cloud Transformation Engineer
+        org: AlgoSystems S.A.
+        dates: May 2022 - November 2024
+        bullets:
+          - Designed, implemented, and supported Microsoft Azure and Microsoft 365 environments, including hybrid integrations with on-premises infrastructure.
+          - Led cloud migration projects, transitioning servers, applications, and user mailboxes from on-premises systems to Azure and Exchange Online with minimal downtime.
+          - Configured and managed Azure resources such as virtual machines, storage, networking, and identity services (Azure AD) to support enterprise workloads.
+          - Administered Microsoft 365 services — including Intune, Defender, SharePoint Online, and Exchange Online — ensuring security, compliance, and productivity.
+          - Deployed and maintained Windows Server environments in hybrid configurations, integrating Active Directory with Azure AD Connect for seamless identity management.
+          - Implemented backup and disaster recovery solutions across cloud and on-premises systems, ensuring data resilience and business continuity.
+          - Provided technical guidance and infrastructure design proposals for clients, optimizing performance, cost, and scalability in cloud and hybrid deployments.
+          - Collaborated cross-functionally with network and security teams to ensure compliance, reliability, and best practices across environments.
+          
+      - title: MW, Cloud & Cybersecurity Engineer
+        org: Bewise
+        dates: September 2019 - May 2022
+        bullets:
+          - Implemented, configured, and maintained Windows Server environments — including Active Directory, Exchange Server, and various application and backup servers — ensuring stability, security, and reliability.
+          - Designed and proposed IT infrastructure and cloud solutions for clients, covering server architecture, network topology, and virtualization strategies.
+          - Administered Microsoft 365 services, including Intune, Defender, and Exchange Online, for device management and secure collaboration.
+          - Deployed and managed Azure infrastructure, provisioning virtual machines, networking, and databases for scalable workloads.
+          - Executed server migrations from on-premises environments to Azure, improving performance, availability, and cost efficiency.
+          - Performed email migrations to Exchange Online, ensuring seamless transition and data integrity.
+          - Managed and monitored backup solutions to protect critical data and support disaster recovery objectives.
+          
+      - title: Computer Technician
+        org: CPI
+        dates: August 2018 - September 2019
+        bullets:
+          - Managed high volumes of support calls and tickets, delivering Tier 1 troubleshooting for over 250+ workstations, corporate mobile devices, and remote/off-site systems.
+          - Documented incidents, processes, and resolutions in the ticketing system to maintain consistent knowledge sharing and workflow transparency.
+          - Escalated complex issues to upper-tier teams and coordinated with external vendors and contractors to ensure timely resolution.
+          - Maintained status updates and tracked progress on high-priority tickets, ensuring clear communication with users and management.
+          - Provided remote support and technical assistance to a secondary site located internationally, ensuring continuity of operations across locations.
+
+      - title: IT DSS
+        org: MSD Greece (Contractor)
+        dates: August 2018 - September 2019
+        bullets:
+          - Managed high volumes of support calls and tickets, delivering Tier 1 troubleshooting for over 250+ workstations, corporate mobile devices, and remote/off-site systems.
+          - Documented incidents, processes, and resolutions in the ticketing system to maintain consistent knowledge sharing and workflow transparency.
+          - Escalated complex issues to upper-tier teams and coordinated with external vendors and contractors to ensure timely resolution.
+          - Maintained status updates and tracked progress on high-priority tickets, ensuring clear communication with users and management.
+          - Provided remote support and technical assistance to a secondary site located internationally, ensuring continuity of operations across locations.
 
   - title: Certifications
     icon: microsoft
     items:
-      - title: Example Cloud Certification
+      - title: Security Operations Analyst Associate (SC-200)
         org: Microsoft
         dates: Active
-      - title: Older Example Certification
+      - title: Azure Virtual Desktop Specialty (AZ-140)
         org: Microsoft
         dates: Expired
-        muted: true
+      - title: Windows Server Hybrid Administrator Associate (AZ-801)
+        org: Microsoft
+        dates: Expired
+      - title: Security Administrator Associate (MS-500)
+        org: Microsoft
+        dates: Expired
+      - title: Azure Security Engineer Associate (AZ-500)
+        org: Microsoft
+        dates: Expired
+      - title: Azure Administrator Associate (AZ-104)
+        org: Microsoft
+        dates: Expired
 
   - title: Education
     icon: graduation-cap
     items:
-      - title: BSc in Computer Science
-        org: Example University
-        dates: "2020"
+      - title: Bachelor of Arts (Honors) in Animation & 3D Interactive Media
+        org: AKTO College
+        dates: "2016"
