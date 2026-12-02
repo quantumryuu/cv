@@ -36,7 +36,7 @@ profile:
   # Your CV as a PDF, inside the "static" folder. Upload it to
   # static/files/ and put its name here, e.g.  cv: /files/My_CV.pdf
   # Leave it empty ("") to hide the "Download CV" button.
-  cv: "files/CV.pdf"
+  cv: "files/cv.pdf"
   cvLabel: Download CV
 
   # Round icons under your name. Remove the ones you don't need.
