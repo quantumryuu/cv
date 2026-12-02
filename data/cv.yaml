@@ -16,10 +16,10 @@
 #   centered  photo, name and links centred on top, your CV below
 #   card      photo, links and "About me" in a box on the left, CV on the right
 #   hero      a wide coloured banner on top with your photo next to your name
-layout: centered
+layout: card
 
 profile:
-  name: Alex Example
+  name: Christos Copani
 
   # A line under your name. Delete the line (or put # in front) to hide it.
   headline: Cloud & Infrastructure Engineer
@@ -55,8 +55,7 @@ profile:
 about:
   title: About me
   text: |
-    Write two or three sentences about yourself here: what you do, what you are
-    good at, and what you are looking for. You can use **bold** text.
+    Experienced Systems and Cloud Engineer with expertise in Microsoft 365, Azure, Windows Server, and hybrid environments. Skilled in infrastructure design, migrations, cloud and on-premises administration, and enterprise IT operations. Recently transitioned into cybersecurity leadership, overseeing endpoint protection, vulnerability management, and security team operations. Proven ability to mentor engineers, drive secure and scalable solutions, and deliver high-quality IT services in dynamic enterprise environments.
 
 # ---------------------------------------------------------------------
 # Sections appear on the page in this order. Rename, remove, reorder or
@@ -75,13 +74,17 @@ sections:
   - title: Experience
     icon: briefcase
     items:
-      - title: Senior Cloud Engineer
-        org: Example Corp
-        dates: January 2024 - Current
+      - title: Cybersecurity Team Leader
+        org: AlgoSystems S.A.
+        dates: June 2025 - March 2026
         bullets:
-          - Designed and maintained cloud infrastructure for 50+ internal applications.
-          - Led the migration of on-premises servers to the cloud with minimal downtime.
-          - Mentored two junior engineers.
+          - Led the Cybersecurity team in protecting enterprise servers, endpoints, and cloud environments, ensuring compliance with organizational and regulatory security standards.
+          - Oversaw vulnerability management, including scanning, analysis, and remediation of security risks across infrastructures.
+          - Directed implementation and administration of EDR/XDR solutions, DLP systems, and privileged access management via CyberArk to enhance threat detection and control.
+          - Utilized FortiTester for breach and attack simulations, validating security defenses and guiding remediation strategies.
+          - Collaborated with the network team to strengthen firewall configurations, access controls, and overall perimeter security.
+          - Partnered with the Systems & Cloud teams to align security best practices with infrastructure design, Azure configurations, and M365 integrations.
+          - Supported executive leadership with risk assessments, security reports, and strategic recommendations to continually improve the organization’s security posture.
 
       - title: Systems Administrator
         org: Sample Ltd
