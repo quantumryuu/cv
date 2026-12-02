@@ -2,10 +2,10 @@
 
 # Your site's address. On GitHub Pages this is filled in automatically,
 # so you can leave it as it is.
-baseURL = "https://example.com/"
+baseURL = "https://cv.ccopani.com/"
 
 # Shown in the browser tab and when the link is shared.
-title = "Alex Example — CV"
+title = "Christos Copani"
 
 # Language of the page (e.g. "en", "el", "de").
 locale = "en"
@@ -17,6 +17,6 @@ disableKinds = ["taxonomy", "term", "RSS", "section", "page"]
 
 [params]
   # One-sentence summary shown by search engines and link previews.
-  description = "Alex Example — Cloud Engineer based in Athens, Greece."
+  description = "Christos Copani — Cloud & Infrastructure Engineer based in Athens, Greece."
   # Colour of the browser bar on mobile phones.
   themeColor = "#14191f"
